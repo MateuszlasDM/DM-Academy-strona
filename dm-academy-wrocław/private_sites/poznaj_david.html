@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DMA > Korepetytorzy</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="icon" href="../Images/ikona.png">
+
+</head>
+<body>
+   <header>
+        <!-- <img id="logo" src="Images/logo.png" alt="dm"> -->
+        <h2>DM Academy</h2>
+            <h2>795 669 045 / 575 751 467</h2>
+        <div>
+            <a href="https://www.facebook.com/profile.php?id=61579857893127" target="_blank">
+                <img src="../Images/facebook_icon.png" alt="Facebook">
+            </a>
+            <a href="./404.html" target="_blank">
+                <img src="../Images/instagram_icon.png" alt="Instagram">
+            </a>
+    </header>
+    <nav>
+        <a class="menuitem"  href="../index.html">Korepetytorzy</a> 
+        <a class="menuitem"  href="../cennik_korepetycji.html">Cennik</a> 
+        <div class="subskrypcja_main">Abonamenty
+            <div class="subskrypcja_dropdown">
+                    <a class="subskrypcja_button" href="../subscriptions/subskrypcja_1.html">Miesięczny</a>
+                    <a class="subskrypcja_button" href="../subscriptions/subskrypcja_2.html">Wsparcie 24</a>
+                    <a class="subskrypcja_button" href="../subscriptions/subskrypcja_3.html">Zadaniowy</a>
+            </div>
+        </div>
+        <a class="menuitem" href="../materialy_dydaktyczne.html">Materiały Dydaktyczne</a>
+        <a class="menuitem" href="../wspolpraca.html">Współpraca</a>     
+    </nav>
+    
+    <div id="mobile-menu-toggle">&#9776; Menu</div>
+            <script>
+                document.getElementById('mobile-menu-toggle').addEventListener('click', function () {
+                    const menu = document.getElementById('menu');
+                    menu.classList.toggle('open');
+                });
+            </script>
+    <div id="korepetytor_main"> 
+        <section>
+            <img src="../Images/teacher_placeholder" alt="David Dziegiel">
+            <h3>David Dziegiel</h3><br>
+            <h4>| Przedmioty </h4><Br>
+            <span style="color: darkblue;">Matematyka / Fizyka</span><br>
+            <h4>| Miasto </h4> <br>
+            <span style="color: teal;">Wrocław i okolice</span>
+            <section  id="korepetytor_opis">
+                <h5>Opis Korepetytora</h5>
+                <!-- <h6>Przykładowy Nagłówek</h6> -->
+                <p>Absolwent I Liceum Ogólnokształcącego im. Adama Mickiewicza w Kluczborku, gdzie ukończył klasę o profilu matematyczno-fizycznym. Bardzo dobre wyniki egzaminu maturalnego umożliwiły mu podjęcie studiów na renomowanym Wydziale Matematyki Uniwersytetu Wrocławskiego. Posiada zarówno solidne podstawy teoretyczne, jak i praktyczne doświadczenie, zdobyte m.in. dzięki programowaniu układów Arduino. Umiejętnie łączy wiedzę z zakresu fizyki i informatyki, co pozwala mu w przystępny i obrazowy sposób przekazywać nawet skomplikowane zagadnienia naukowe.</p>
+            </section>
+            <section id="korepetytor_achivements">
+                <h5>Osiągnięcia</h5>
+                <ul>
+                    <li>Laureat licznych konkursów Fizycznych</li>
+                    <li>Organizator i egzaminator matematycznych konkursów  szkolnych</li>
+                </ul>
+            </section>
+             <a target="_blank" href="https://docs.google.com/forms/d/e/1FAIpQLSephCF3q9d8rge2ruqtHDzEe01TkB_L482D8Uyeu8B_P4etKA/viewform?usp=pp_url&entry.1970139431=David%20Dziegiel">Umów się na spotkanie</a><!--Odnosi sie do osoby wyżej-->
+        </section>
+    </div> 
+    <footer>
+        <p>DM Academy <br>Twój partner w edukacji od 2024</p>
+    </footer>
+    <script>
+    const logo = document.getElementById("logo");
+    let logoposition = "left";
+
+    logo.addEventListener("click", () => {
+        if (logoposition === "left") {
+            logo.style.transform ="scale(0)";
+            setTimeout(() => {
+                logo.style.float = "right";
+                logoposition = "right";
+                logo.style.transform = "scale(1)";
+            }, 1000);
+        } else {
+            logo.style.transform ="scale(0)";
+            setTimeout(() => {
+                logo.style.float = "left";
+                logoposition = "left";
+                logo.style.transform = "scale(1)";
+            }, 1000);
+        }
+    });
+</script>
+
+</body>
+</html>
+
+

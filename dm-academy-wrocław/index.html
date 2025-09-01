@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DM Academy</title>
+    <title>DMA > Korepetytorzy</title>
     <link rel="stylesheet" href="style.css">
     <link rel="icon" href="Images/ikona.png">
- 
+    <meta name="description" content="DM Academy - Profesjonalne korepetycje z matematyki, chemii i fizyki we Wrocławiu. Sprawdź naszą ofertę!">
 </head>
 <body>
     <header>
@@ -14,15 +14,13 @@
         <h2>DM Academy</h2>
             <h2>795 669 045 / 575 751 467</h2>
         <div>
-            <a href="https://www.facebook.com/groups/dmacademywroclaw/" target="_blank">
+            <a href="https://www.facebook.com/profile.php?id=61579857893127" target="_blank">
                 <img src="./Images/facebook_icon.png" alt="Facebook">
             </a>
             <a href="./404.html" target="_blank">
                 <img src="./Images/instagram_icon.png" alt="Instagram">
             </a>
-            <a href="./404.html" target="_blank"> <!--firma jeszcze nie ma yt :(-->
-                <img src="./Images/youtube_icon.png" alt="Youtube">
-            </a>
+            
         </div>
     </header>
     <nav>
@@ -30,28 +28,127 @@
         <a class="menuitem"  href="cennik_korepetycji.html">Cennik</a> 
         <div class="subskrypcja_main">Abonamenty
             <div class="subskrypcja_dropdown">
-                    <a class="subskrypcja_button" href="subskrypcja_1.html">Miesięczny</a>
-                    <a class="subskrypcja_button" href="subskrypcja_2.html">Wsparcie 24</a>
-                    <a class="subskrypcja_button" href="subskrypcja_3.html">Zadaniowy</a>
+                    <a class="subskrypcja_button" href="./subscriptions/subskrypcja_1.html">Miesięczny</a>
+                    <a class="subskrypcja_button" href="./subscriptions/subskrypcja_2.html">Wsparcie 24</a>
+                    <a class="subskrypcja_button" href="./subscriptions/subskrypcja_3.html">Zadaniowy</a>
             </div>
         </div>
         <a class="menuitem" href="materialy_dydaktyczne.html">Materiały Dydaktyczne</a>
-        <a class="menuitem" href="wspolpraca.html">Współpraca</a>
+        <a class="menuitem" href="wspolpraca.html">Współpraca</a>     
     </nav>
-    
-    <main id="err_main">
-        <h1>Ups..?</h1>
-        <h3>Ta strona nie istnieje</h3>
-        <div>
-            <p>Aktualnie jeszcze pracujemy nad stworzeniem tej strony w celu stworzenia jak najlepszych doświadczeń dla naszych klijentów<br>
-               <br> ~Zespół Techniczny DM Academy</p>
-            </div>
-    </main>
 
-    
+    <main id="korepetytorzy_main">
+        <h1 id="korepetytorzy">Nasi Korepetytorzy</h1>
+        <form class="filter-form"><!-- Formularz -->
+            <label for="choose_city">Wybór Miasta</label>
+            <select id="choose_city" name="choose_city">
+                <option value="all_city">Wszystkie</option>
+                <option value="wroclaw">Wrocław</option>
+            </select>
+
+            <label for="choose_subject">Wybór Przedmiotu</label>
+            <select id="choose_subject" name="choose_subject">
+                <option value="all_subject">Wszystkie</option>
+                <option value="wroclaw">Matematyka</option>
+                <option value="chemia">Chemia</option>
+                <option value="fizyka">Fizyka</option>
+            </select>
+        </form>
+
+        <script>
+            let formularzMiast = document.getElementById('choose_city')
+            let formularzPrzedmiotow = document.getElementById('choose_subject')
+            formularzMiast.onchange = Update
+            formularzPrzedmiotow.onchange = Update
+            function Update(){
+                let WybranyPrzedmiot = formularzPrzedmiotow.value
+                let WybraneMiasto = formularzMiast.value
+
+                document.querySelectorAll('#korepetytorzy_main section').forEach(element => {
+                    let matchingCity = WybraneMiasto === 'all_city' || element.classList.contains(WybraneMiasto)
+                    let matchingSubject = WybranyPrzedmiot === 'all_subject' ||  element.classList.contains(WybranyPrzedmiot)
+
+                    if (matchingCity && matchingSubject){
+                        // pokazuje sie
+                        console.log('Pokazywanie')
+                        element.classList.remove('hidden')
+                    } else {
+                        console.log('Chowanie')
+                        element.classList.add('hidden')
+                    }
+
+
+                })
+                
+            }
+        </script>
+
+
+    <!--Mateusz-->
+        <section class="wroclaw chemia matematyka">
+            <img src="Images/teacher_placeholder.png" alt="Mateusz Łaś">
+            <h3 class = "grey_text">Mateusz Łaś </h3><br>
+            <h4 class = "grey_text">| Przedmioty </h4><Br>
+            <span style="color: purple;">Matematyka / Chemia</span><br>
+            <h4 class = "grey_text">| Miasto </h4> <br>
+            <span style="color:teal">Wrocław i okolice</span>
+            <a href="private_sites/poznaj_las.html">Umów Wizytę</a>
+        </section>
+        
+    <!--David-->
+        <section class="wroclaw matematyka fizyka"> 
+            <img src="Images/teacher_placeholder.png" alt="David Dziegiel">
+            <h3 class = "grey_text">David Dziegiel </h3><br>
+            <h4 class = "grey_text">| Przedmioty </h4><Br>
+            <span style="color: darkblue;">Matematyka / Fizyka</span><br>
+            <h4 class = "grey_text">| Miasto </h4> <br>
+            <span style="color: teal;">Wrocław i okolice</span>
+            <a href="private_sites/poznaj_david.html">Umów Wizytę</a>
+        </section>
+
+    <!--Example-->
+    <!-- 
+        <section class=""> 
+            <img src="Images/teacher_placeholder.png" alt="__PLACE_HOLDER__">
+            <h3 class = "grey_text">__PLACE_HOLDER__</h3><br>
+            <h4 class = "grey_text">| Przedmioty </h4><Br>
+            <span style="color: red;">_Przykładowy Przedmiot_ /// _Przykładowy Przedmiot_ </span><br>
+            <h4 class = "grey_text">| Miasto </h4> <br>
+            <span style="color: red;">_Przykładowa Lokalizacja_</span>
+            <a href="404.html">Umów Wizytę</a>
+        </section>
+    -->
+
+    </main> 
+
     <footer>
-        <p>DM Academy <br>2024-2025 Żadne prawa nie są zastrzeżone </p>
+<p>DM Academy <br>Twój partner w edukacji od 2024</p>
     </footer>
-    
+
+    <script>
+    const logo = document.getElementById("logo");
+    let logoposition = "left";
+
+    logo.addEventListener("click", () => {
+        if (logoposition === "left") {
+            logo.style.transform ="scale(0)";
+            setTimeout(() => {
+                logo.style.float = "right";
+                logoposition = "right";
+                logo.style.transform = "scale(1)";
+            }, 1000);
+        } else {
+            logo.style.transform ="scale(0)";
+            setTimeout(() => {
+                logo.style.float = "left";
+                logoposition = "left";
+                logo.style.transform = "scale(1)";
+            }, 1000);
+        }
+    });
+</script>
+
 </body>
 </html>
+
+

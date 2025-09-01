@@ -99,10 +99,6 @@ footer{
     border-top-right-radius: 100px;
 }
 
-ul{
-    list-style: none;
-}
-
 /*err*/
 
 #err_main{
@@ -253,7 +249,6 @@ table{
     font-size: 80%;
 }
 #korepetytor_main ul{
-    list-style-type: disc;
     font-size: 80%;
 }
 #korepetytor_main span{

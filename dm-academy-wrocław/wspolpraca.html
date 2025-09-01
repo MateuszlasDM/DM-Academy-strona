@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DMA > Korepetytorzy</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="Images/ikona.png">
+
+</head>
+<body>
+   <header>
+        <!-- <img id="logo" src="Images/logo.png" alt="dm"> -->
+        <h2>DM Academy</h2>
+            <h2>795 669 045 / 575 751 467</h2>
+        <div>
+            <a href="https://www.facebook.com/profile.php?id=61579857893127" target="_blank">
+                <img src="./Images/facebook_icon.png" alt="Facebook">
+            </a>
+            <a href="./404.html" target="_blank">
+                <img src="./Images/instagram_icon.png" alt="Instagram">
+            </a>
+            
+        </div>
+    </header>
+    <nav>
+        <a class="menuitem"  href="index.html">Korepetytorzy</a> 
+        <a class="menuitem"  href="cennik_korepetycji.html">Cennik</a> 
+        <div class="subskrypcja_main">Abonamenty
+            <div class="subskrypcja_dropdown">
+                    <a class="subskrypcja_button" href="./subscriptions/subskrypcja_1.html">Miesięczny</a>
+                    <a class="subskrypcja_button" href="./subscriptions/subskrypcja_1.html">Wsparcie 24</a>
+                    <a class="subskrypcja_button" href="./subscriptions/subskrypcja_1.html">Zadaniowy</a>
+            </div>
+        </div>
+        <a class="menuitem" href="materialy_dydaktyczne.html">Materiały Dydaktyczne</a>
+        <a class="menuitem" href="wspolpraca.html">Współpraca</a>     
+    </nav>
+    <!-- <div id="mobile-menu-toggle">&#9776; Menu</div>
+            <script>
+                document.getElementById('mobile-menu-toggle').addEventListener('click', function () {
+                    const menu = document.getElementById('menu');
+                    menu.classList.toggle('open');
+                });
+            </script> -->
+
+    <main>
+        <div class="wspolpraca1">
+            <h2>Nasza Oferta</h2>
+        </div>
+        <div class="wspolpraca2">
+            <ol>
+                <li>Atrakcyjne wynagrodzenie od 30,50 zł do 50 zł za godzinę</li>
+                <li>Możliwość wyboru przedmiotów i poziomu kształcenia zgodnie z kompetencjami i zainteresowaniami</li>
+                <li>Stały grafik zajęć dopasowany do indywidualnych możliwości czasowych</li>
+                <li>Jasna i przejrzysta ścieżka awansu</li>
+                <li>Awans uzależniony od wyników i zaangażowania, dający realny wpływ na własną karierę</li>
+                <li>Wsparcie w transporcie, aby ułatwić dotarcie do ucznia</li>
+            </ol>
+        </div>
+        <div class="wspolpraca1">
+            <h2>Nasza Oczekiwania</h2>
+        </div>
+        <div class="wspolpraca2">
+            <p>Prowadzenie korepetycji wyłącznie w formie stacjonarnej</p>
+            <p>Status studenta do 26 roku życia</p>
+            <p>Dostosowanie się do kultury organizacyjnej</p>
+            <p>Umiejętność tłumaczenia i przekazywania wiedzy</p>
+            <p>Estetyczny i schludny wygląd</p>
+            <p>Cierpliwość i Kreatywność</p>
+        </div>
+        <div id="wspolpracaAplikuj">
+            <a href="https://www.olx.pl/oferta/praca/korepetytor-matematyki-chemii-i-fizyki-CID4-ID15fx9T.html?bs=olx_pro_listing&my_ads=1">
+                <h4>Aplikuj</h4>
+            </a>
+            
+        </div>
+    </main>
+    <footer>
+<p>DM Academy <br>Twój partner w edukacji od 2024</p>
+    </footer>
+
+    <script>
+    const logo = document.getElementById("logo");
+    let logoposition = "left";
+
+    logo.addEventListener("click", () => {
+        if (logoposition === "left") {
+            logo.style.transform ="scale(0)";
+            setTimeout(() => {
+                logo.style.float = "right";
+                logoposition = "right";
+                logo.style.transform = "scale(1)";
+            }, 1000);
+        } else {
+            logo.style.transform ="scale(0)";
+            setTimeout(() => {
+                logo.style.float = "left";
+                logoposition = "left";
+                logo.style.transform = "scale(1)";
+            }, 1000);
+        }
+    });
+</script>
+
+</body>
+</html>
+
+

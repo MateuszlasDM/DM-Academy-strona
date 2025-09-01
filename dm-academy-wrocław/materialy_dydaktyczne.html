@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DMA > Cennik Korepetycji</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="Images/ikona.png">
+
+</head>
+
+<body>
+    <header>
+        <!-- <img id="logo" src="Images/logo.png" alt="dm"> -->
+        <h2>DM Academy</h2>
+            <h2>795 669 045 / 575 751 467</h2>
+        <div>
+            <a href="https://www.facebook.com/profile.php?id=61579857893127" target="_blank">
+                <img src="./Images/facebook_icon.png" alt="Facebook">
+            </a>
+            <a href="./404.html" target="_blank">
+                <img src="./Images/instagram_icon.png" alt="Instagram">
+            </a>
+            
+        </div>
+    </header>
+    <nav>
+        <a class="menuitem" href="index.html">Korepetytorzy</a>
+        <a class="menuitem" href="cennik_korepetycji.html">Cennik</a>
+        <div class="subskrypcja_main">Subskrypcje
+            <div class="subskrypcja_dropdown">
+                <a class="subskrypcja_button" href="subscriptions/subskrypcja_1.html">Subskrypcja 1</a>
+                <a class="subskrypcja_button" href="subscriptions/subskrypcja_2.html">Subskrypcja 2</a>
+                <a class="subskrypcja_button" href="subscriptions/subskrypcja_3.html">Subskrypcja 3</a>
+            </div>
+        </div>
+        <a class="menuitem" href="materialy_dydaktyczne.html">Materiały Dydaktyczne</a>
+        <a class="menuitem" href="wspolpraca.html">Współpraca</a>
+    </nav>
+
+    <main>
+        <!-- <div id="mobile-menu-toggle">&#9776; Menu</div>
+            <script>
+                document.getElementById('mobile-menu-toggle').addEventListener('click', function () {
+                    const menu = document.getElementById('menu');
+                    menu.classList.toggle('open');
+                });
+            </script> -->
+        <h3>Nasze Podręczniki</h3>
+        <div class="podreczniki">
+            <!-- Podrecznik -->
+            <div class="podrecznik">
+                <div class="tytul">
+                    <h2>Korepetyor Matematyczny 1</h2>
+                </div>
+                <div class="cena">
+                    <p>Cena: Brak</p>
+                </div>
+                <button id="previous_1">
+                    &leftarrow;
+                </button>
+                <img id="podrecznik1" src="./Images/podrecznik1_0.png" alt="Podrecznik">
+                 <button id="next_1">
+                    &rightarrow;
+                </button>
+                <script>
+                    let aktualnaStrona1 = 0;
+                    let totalStrony1 = 2;
+                    let imgElement1 = document.getElementById("podrecznik1");
+                    let nextButton1 = document.getElementById("next_1");
+                    let previousButton1 = document.getElementById("previous_1");
+
+                    function UpdateImage1() {
+                        imgElement1.src = "./Images/podrecznik1_" + aktualnaStrona1 + ".png";
+                        imgElement1.alt = 'Strona Podręcznika 1 - ' + aktualnaStrona1;
+                    }
+
+                    nextButton1.addEventListener("click", () => {
+                        aktualnaStrona1++;
+                        if (aktualnaStrona1 >= totalStrony1) aktualnaStrona1 = 0;
+                        UpdateImage1();
+                    });
+
+                    previousButton1.addEventListener("click", () => {
+                        aktualnaStrona1--;
+                        if (aktualnaStrona1 < 0) aktualnaStrona1 = totalStrony1 - 1;
+                        UpdateImage1();
+                    });
+
+
+                </script>
+                <div class="opis">
+                    <p>Korepetyor matematyczny 1 to pierwsza część czterotomowego cyklu repetytoriów, stworzonych z myślą o uczniach, maturzystach i wszystkich, którzy chcą solidnie powtórzyć materiał z matematyki.</p>
+                    <p><b>W tym tomie znajdziesz:</b></p>
+                    <ul>
+                        <li>W pierwszej części podręcznika omówiono podstawowe zagadnienia i działania matematyczne, takie jak logarytmy, parametry, wartości bezwzględne oraz potęgi. Następnie przedstawiono kompleksowe wprowadzenie do pojęcia funkcji, ze szczególnym uwzględnieniem funkcji liniowej i kwadratowej. Całość kończą praktyczne zadania oparte na arkuszach maturalnych z poprzednich lat.</li>
+                        <li>Usystematyzowane zagadnienia matematyczne, opracowane w przystępny i przejrzysty sposób</li>
+                        <li>Zadania o różnym stopniu trudności – od podstawowych przykładów po bardziej wymagające problemy</li>
+                        <li>Szczegółowe rozwiązania krok po kroku, które pomogą Ci zrozumieć metody i schematy rozwiązywania</li>
+                        <li>Praktyczne wskazówki i podpowiedzi ułatwiające samodzielną naukę</li>                        
+                    </ul>
+                    <p>
+                        Książka została przygotowana tak, by mogła służyć zarówno jako kompleksowe repetytorium przed sprawdzianem czy maturą, jak i jako pomoc w systematycznej nauce. To doskonały towarzysz każdego, kto chce zyskać pewność w obliczeniach i logicznym myśleniu
+                    </p>
+                </div>
+            </div>
+            <!-- Podrecznik -->
+            <div class="podrecznik">
+                <div class="tytul">
+                    <h2>Korepetyor Matematyczny 2</h2>
+                </div>
+                <div class="cena">
+                    <p>Cena: brak</p>
+                </div>
+                 <button id="previous_2">
+                    &leftarrow;
+                </button>
+                <img id="podrecznik2" src="./Images/podrecznik2_0.png" alt="Podrecznik">
+                <button id="next_2">
+                    &rightarrow;
+                </button>
+                <script>
+                   let aktualnaStrona2 = 0;
+                    let totalStrony2 = 1;
+                    let imgElement2 = document.getElementById("podrecznik2");
+                    let nextButton2 = document.getElementById("next_2");
+                    let previousButton2 = document.getElementById("previous_2");
+
+                    function UpdateImage() {
+                        imgElement2.src = "./Images/podrecznik2_" + aktualnaStrona2 + ".png";
+                        imgElement2.alt = 'Strona Podręcznika 2 - ' + aktualnaStrona2;
+                    }
+
+                    nextButton2.addEventListener("click", () => {
+                        aktualnaStrona2++;
+                        if (aktualnaStrona2 >= totalStrony2) aktualnaStrona2 = 0;
+                        UpdateImage();
+                    });
+
+                    previousButton2.addEventListener("click", () => {
+                        aktualnaStrona2--;
+                        if (aktualnaStrona2 < 0) aktualnaStrona2 = totalStrony2 - 1;
+                        UpdateImage();
+                    });
+
+
+                </script>
+                <div class="opis">
+                    <p>brak</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+    <footer>
+<p>DM Academy <br>Twój partner w edukacji od 2024</p>
+    </footer>
+    <script>
+        const logo = document.getElementById("logo");
+        let logoposition = "left";
+
+        logo.addEventListener("click", () => {
+            if (logoposition === "left") {
+                logo.style.transform = "scale(0)";
+                setTimeout(() => {
+                    logo.style.float = "right";
+                    logoposition = "right";
+                    logo.style.transform = "scale(1)";
+                }, 1000);
+            } else {
+                logo.style.transform = "scale(0)";
+                setTimeout(() => {
+                    logo.style.float = "left";
+                    logoposition = "left";
+                    logo.style.transform = "scale(1)";
+                }, 1000);
+            }
+        });
+    </script>
+    
+</body>
+
+</html>
