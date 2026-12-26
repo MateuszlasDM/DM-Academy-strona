@@ -4,27 +4,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DM Academy</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="Images/ikona.png">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="icon" href="../Images/ikona.png">
 </head>
 <body>
     <header>
-        <img id="logo" src="Images/logo.png" alt="dm">
+        <img id="logo" src="../Images/logo.png" alt="dm">
         <h2>DM Academy </h2>
         <h2>Akademia Mateusza Łasia i Davida Dziegla </h2>
     </header>
     <div class="separator"></div>
     <div id="menu"> 
-            <a class="menuitem" href="korepetytorzy.html">Korepetytorzy</a>
-            <a class="menuitem"  href="cennik_korepetycji.html">Cennik</a> 
-            <a class="menuitem"  href="404.html">Cennik Subskrypcji</a>
-            <a class="menuitem" href="404.html">Materiały<br>Dydaktyczne</a>
-            <a class="menuitem" href="404.html">Współpraca</a>
+            <a class="menuitem" href="../index.html">Korepetytorzy</a>
+            <a class="menuitem"  href="../cennik_korepetycji.html">Cennik</a> 
+            <a class="menuitem"  href="../404.html">Cennik Subskrypcji</a>
+            <a class="menuitem" href="../404.html">Materiały<br>Dydaktyczne</a>
+            <a class="menuitem" href="../404.html">Współpraca</a>
     </div>
     <section id="main">
         <div id="mobile-menu-toggle">&#9776; Menu</div>
             <script>
-                document.getElementById('mobile-menu-toggle').addEventListener('click', function () {
+                document.getElementById('mobile-menu-toggle')?.addEventListener('click', function () {
                     const menu = document.getElementById('menu');
                     menu.classList.toggle('open');
                 });
@@ -39,7 +39,7 @@
     const logo = document.getElementById("logo");
     let logoposition = "left";
 
-    logo.addEventListener("click", () => {
+    logo?.addEventListener("click", () => {
         if (logoposition === "left") {
             logo.style.transform ="scale(0)";
             setTimeout(() => {

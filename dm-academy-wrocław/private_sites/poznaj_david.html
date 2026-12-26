@@ -17,7 +17,7 @@
             <a href="https://www.facebook.com/profile.php?id=61579857893127" target="_blank">
                 <img src="../Images/facebook_icon.png" alt="Facebook">
             </a>
-            <a href="./404.html" target="_blank">
+            <a href="../404.html" target="_blank">
                 <img src="../Images/instagram_icon.png" alt="Instagram">
             </a>
     </header>
@@ -37,14 +37,14 @@
     
     <div id="mobile-menu-toggle">&#9776; Menu</div>
             <script>
-                document.getElementById('mobile-menu-toggle').addEventListener('click', function () {
+                document.getElementById('mobile-menu-toggle')?.addEventListener('click', function () {
                     const menu = document.getElementById('menu');
                     menu.classList.toggle('open');
                 });
             </script>
     <div id="korepetytor_main"> 
         <section>
-            <img src="../Images/teacher_placeholder" alt="David Dziegiel">
+            <img src="../Images/teacher_placeholder.png" alt="David Dziegiel">
             <h3>David Dziegiel</h3><br>
             <h4>| Przedmioty </h4><Br>
             <span style="color: darkblue;">Matematyka / Fizyka</span><br>
@@ -72,7 +72,7 @@
     const logo = document.getElementById("logo");
     let logoposition = "left";
 
-    logo.addEventListener("click", () => {
+    logo?.addEventListener("click", () => {
         if (logoposition === "left") {
             logo.style.transform ="scale(0)";
             setTimeout(() => {

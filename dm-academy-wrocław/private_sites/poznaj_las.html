@@ -17,7 +17,7 @@
             <a href="https://www.facebook.com/profile.php?id=61579857893127" target="_blank">
                 <img src="../Images/facebook_icon.png" alt="Facebook">
             </a>
-            <a href="./404.html" target="_blank">
+            <a href="../404.html" target="_blank">
                 <img src="../Images/instagram_icon.png" alt="Instagram">
             </a>
         </div>
@@ -38,7 +38,7 @@
     
     <div id="mobile-menu-toggle">&#9776; Menu</div>
             <script>
-                document.getElementById('mobile-menu-toggle').addEventListener('click', function () {
+                document.getElementById('mobile-menu-toggle')?.addEventListener('click', function () {
                     const menu = document.getElementById('menu');
                     menu.classList.toggle('open');
                 });
@@ -74,7 +74,7 @@
     const logo = document.getElementById("logo");
     let logoposition = "left";
 
-    logo.addEventListener("click", () => {
+    logo?.addEventListener("click", () => {
         if (logoposition === "left") {
             logo.style.transform ="scale(0)";
             setTimeout(() => {
